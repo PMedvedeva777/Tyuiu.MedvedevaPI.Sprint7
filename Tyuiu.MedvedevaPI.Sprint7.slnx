@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Project Path="Tyuiu.MedvedevaPI.Sprint7.Project.V5.Lib/Tyuiu.MedvedevaPI.Sprint7.Project.V5.Lib.csproj" />
+  <Project Path="Tyuiu.MedvedevaPI.Sprint7.Project.V5.Test/Tyuiu.MedvedevaPI.Sprint7.Project.V5.Test.csproj" />
+  <Project Path="Tyuiu.MedvedevaPI.Sprint7.Project.V5/Tyuiu.MedvedevaPI.Sprint7.Project.V5.csproj" />
+</Solution>
